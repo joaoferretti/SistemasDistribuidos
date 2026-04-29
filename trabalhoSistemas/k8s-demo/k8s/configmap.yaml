@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: k8s-demo-config
+  namespace: default
+data:
+  BACKEND_URL: "http://backend-service:3001"
